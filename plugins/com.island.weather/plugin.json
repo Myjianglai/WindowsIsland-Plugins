@@ -1,0 +1,68 @@
+{
+  "id": "com.island.weather",
+  "name": "天气",
+  "version": "1.1.0",
+  "apiVersion": 1,
+  "author": "Island",
+  "description": "查看当前天气和三日预报，按需显示体感温度、降水概率、湿度和风速。",
+  "runtime": "island-card/1",
+  "main": "dist/index.js",
+  "platforms": [
+    "windows"
+  ],
+  "permissions": [
+    "network"
+  ],
+  "network": [
+    "api.open-meteo.com"
+  ],
+  "setting": "城市",
+  "refreshMinutes": 30,
+  "choices": {
+    "上海": "https://api.open-meteo.com/v1/forecast?latitude=31.23&longitude=121.47&current=temperature_2m,weather_code,relative_humidity_2m,apparent_temperature,wind_speed_10m&daily=temperature_2m_max,temperature_2m_min,weather_code,precipitation_probability_max&timezone=Asia%2FShanghai&forecast_days=3",
+    "北京": "https://api.open-meteo.com/v1/forecast?latitude=39.9&longitude=116.4&current=temperature_2m,weather_code,relative_humidity_2m,apparent_temperature,wind_speed_10m&daily=temperature_2m_max,temperature_2m_min,weather_code,precipitation_probability_max&timezone=Asia%2FShanghai&forecast_days=3",
+    "杭州": "https://api.open-meteo.com/v1/forecast?latitude=30.27&longitude=120.15&current=temperature_2m,weather_code,relative_humidity_2m,apparent_temperature,wind_speed_10m&daily=temperature_2m_max,temperature_2m_min,weather_code,precipitation_probability_max&timezone=Asia%2FShanghai&forecast_days=3",
+    "南京": "https://api.open-meteo.com/v1/forecast?latitude=32.06&longitude=118.8&current=temperature_2m,weather_code,relative_humidity_2m,apparent_temperature,wind_speed_10m&daily=temperature_2m_max,temperature_2m_min,weather_code,precipitation_probability_max&timezone=Asia%2FShanghai&forecast_days=3",
+    "苏州": "https://api.open-meteo.com/v1/forecast?latitude=31.3&longitude=120.58&current=temperature_2m,weather_code,relative_humidity_2m,apparent_temperature,wind_speed_10m&daily=temperature_2m_max,temperature_2m_min,weather_code,precipitation_probability_max&timezone=Asia%2FShanghai&forecast_days=3",
+    "广州": "https://api.open-meteo.com/v1/forecast?latitude=23.13&longitude=113.26&current=temperature_2m,weather_code,relative_humidity_2m,apparent_temperature,wind_speed_10m&daily=temperature_2m_max,temperature_2m_min,weather_code,precipitation_probability_max&timezone=Asia%2FShanghai&forecast_days=3",
+    "深圳": "https://api.open-meteo.com/v1/forecast?latitude=22.54&longitude=114.06&current=temperature_2m,weather_code,relative_humidity_2m,apparent_temperature,wind_speed_10m&daily=temperature_2m_max,temperature_2m_min,weather_code,precipitation_probability_max&timezone=Asia%2FShanghai&forecast_days=3",
+    "成都": "https://api.open-meteo.com/v1/forecast?latitude=30.57&longitude=104.07&current=temperature_2m,weather_code,relative_humidity_2m,apparent_temperature,wind_speed_10m&daily=temperature_2m_max,temperature_2m_min,weather_code,precipitation_probability_max&timezone=Asia%2FShanghai&forecast_days=3",
+    "武汉": "https://api.open-meteo.com/v1/forecast?latitude=30.59&longitude=114.31&current=temperature_2m,weather_code,relative_humidity_2m,apparent_temperature,wind_speed_10m&daily=temperature_2m_max,temperature_2m_min,weather_code,precipitation_probability_max&timezone=Asia%2FShanghai&forecast_days=3",
+    "重庆": "https://api.open-meteo.com/v1/forecast?latitude=29.56&longitude=106.55&current=temperature_2m,weather_code,relative_humidity_2m,apparent_temperature,wind_speed_10m&daily=temperature_2m_max,temperature_2m_min,weather_code,precipitation_probability_max&timezone=Asia%2FShanghai&forecast_days=3",
+    "西安": "https://api.open-meteo.com/v1/forecast?latitude=34.34&longitude=108.94&current=temperature_2m,weather_code,relative_humidity_2m,apparent_temperature,wind_speed_10m&daily=temperature_2m_max,temperature_2m_min,weather_code,precipitation_probability_max&timezone=Asia%2FShanghai&forecast_days=3",
+    "天津": "https://api.open-meteo.com/v1/forecast?latitude=39.12&longitude=117.2&current=temperature_2m,weather_code,relative_humidity_2m,apparent_temperature,wind_speed_10m&daily=temperature_2m_max,temperature_2m_min,weather_code,precipitation_probability_max&timezone=Asia%2FShanghai&forecast_days=3",
+    "宁波": "https://api.open-meteo.com/v1/forecast?latitude=29.87&longitude=121.55&current=temperature_2m,weather_code,relative_humidity_2m,apparent_temperature,wind_speed_10m&daily=temperature_2m_max,temperature_2m_min,weather_code,precipitation_probability_max&timezone=Asia%2FShanghai&forecast_days=3",
+    "合肥": "https://api.open-meteo.com/v1/forecast?latitude=31.82&longitude=117.23&current=temperature_2m,weather_code,relative_humidity_2m,apparent_temperature,wind_speed_10m&daily=temperature_2m_max,temperature_2m_min,weather_code,precipitation_probability_max&timezone=Asia%2FShanghai&forecast_days=3",
+    "长沙": "https://api.open-meteo.com/v1/forecast?latitude=28.23&longitude=112.94&current=temperature_2m,weather_code,relative_humidity_2m,apparent_temperature,wind_speed_10m&daily=temperature_2m_max,temperature_2m_min,weather_code,precipitation_probability_max&timezone=Asia%2FShanghai&forecast_days=3",
+    "青岛": "https://api.open-meteo.com/v1/forecast?latitude=36.07&longitude=120.38&current=temperature_2m,weather_code,relative_humidity_2m,apparent_temperature,wind_speed_10m&daily=temperature_2m_max,temperature_2m_min,weather_code,precipitation_probability_max&timezone=Asia%2FShanghai&forecast_days=3"
+  },
+  "icon": "cloud-sun",
+  "category": "资讯",
+  "options": {
+    "温度单位": [
+      "°C",
+      "°F"
+    ],
+    "风速单位": [
+      "km/h",
+      "m/s",
+      "mph"
+    ],
+    "体感温度": [
+      "开启",
+      "关闭"
+    ],
+    "降水概率": [
+      "开启",
+      "关闭"
+    ],
+    "湿度": [
+      "开启",
+      "关闭"
+    ],
+    "风速": [
+      "开启",
+      "关闭"
+    ]
+  }
+}

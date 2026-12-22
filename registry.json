@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "revision": 3,
+  "plugins": [
+    {
+      "id": "com.island.weather",
+      "version": "1.1.0",
+      "name": "天气",
+      "description": "查看当前天气和三日预报，按需显示体感温度、降水概率、湿度和风速。",
+      "author": "Island",
+      "apiVersion": 1,
+      "runtime": "island-card/1",
+      "platforms": [
+        "windows"
+      ],
+      "permissions": [
+        "network"
+      ],
+      "network": [
+        "api.open-meteo.com"
+      ],
+      "icon": "cloud-sun",
+      "category": "资讯",
+      "featured": true,
+      "size": 8992,
+      "sha256": "f7708f39b103e4dd528dd4d8701105afc0daeec1df1f3e8a1ac6b407d4c4d6d7"
+    }
+  ],
+  "revoked": []
+}
