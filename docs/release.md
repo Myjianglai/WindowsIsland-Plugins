@@ -17,7 +17,7 @@
 2. 在 Island 主仓库执行以下集成测试，替换可执行文件和安装包路径。省略 `--live` 可跳过真实天气结果断言，测试启用时仍会尝试发起请求。
 
 ```powershell
-dotnet run --project tests/Island.PluginTests -- "D:\path\Island.exe" "D:\Island-Plugins\artifacts\com.island.weather-1.1.0.island" --live
+dotnet run --project tests/Island.PluginTests -- "D:\path\Island.exe" "D:\Island-Plugins\artifacts\com.island.weather-1.1.1.island" --live
 ```
 
 3. 在有图形界面的测试版验证选择文件、单文件拖放、首次授权提示、展开标签与收起条。对照脚本输出复核 SHA-256。保存源码提交号、主程序版本与实际测试记录。

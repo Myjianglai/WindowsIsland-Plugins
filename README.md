@@ -25,7 +25,7 @@
 python scripts/pack.py com.island.weather
 ```
 
-1. 在 Windows 测试版打开「设置 → 插件 → 从文件安装」，选择 `artifacts/com.island.weather-1.1.0.island`，也可直接拖到岛上。
+1. 在 Windows 测试版打开「设置 → 插件 → 从文件安装」，选择 `artifacts/com.island.weather-1.1.1.island`，也可直接拖到岛上。
 2. 核对插件 ID、版本与联网域名，确认后安装并启用。当前本地包未签名，只安装可信代码。
 3. 在设置中选择城市，展开岛屿并点击「天气」查看三日预报。详见[天气插件说明](plugins/com.island.weather/README.md)。
 

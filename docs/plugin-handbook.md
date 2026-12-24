@@ -2,7 +2,7 @@
 
 [插件首页](../README.md) · [设计 UI](#一设计-ui) · [开发](#二开发第一个插件) · [测试](#三打包与测试) · [发版](#四发布到-gitlab) · [撤回](#五故障与撤回)
 
-适用范围为 Windows `island-card/1`、API 1 和私有 GitLab 测试市场。先用离线「工作状态」跑通开发流程，再用[天气 1.1.0](../plugins/com.island.weather/README.md)验证真实联网和升级。示例版本已发布，请勿重复上传。
+适用范围为 Windows `island-card/1`、API 1 和私有 GitLab 测试市场。先用离线「工作状态」跑通开发流程，再用[天气 1.1.1](../plugins/com.island.weather/README.md)验证真实联网和升级。示例版本已发布，请勿重复上传。
 
 | 改动 | 维护位置 | 交付物 |
 | --- | --- | --- |
@@ -99,7 +99,7 @@ function render({ choice, data, options }) {
 ```powershell
 python scripts/pack.py org.example.status
 python scripts/pack.py com.island.weather
-Get-FileHash -Algorithm SHA256 -LiteralPath .\artifacts\com.island.weather-1.1.0.island
+Get-FileHash -Algorithm SHA256 -LiteralPath .\artifacts\com.island.weather-1.1.1.island
 ```
 
 [打包脚本](../scripts/pack.py)输出路径和 SHA-256。包为 ZIP 格式，仅允许根目录 `plugin.json`、`sample.json` 和 `dist/index.js` 三个条目。脚本自动把 `src/index.js` 写成 `dist/index.js`。每个文件非空且不超过 64 KiB，整包不超过 256 KiB。打包成功后仍需用真实宿主验证。
@@ -112,7 +112,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\artifacts\com.island.weather-1.1.0
 
 ```powershell
 $exe = 'D:\MyProject\src\Island.App\bin\local-plugins-dialog\Island.exe'
-$pkg = 'D:\Island-Plugins\artifacts\com.island.weather-1.1.0.island'
+$pkg = 'D:\Island-Plugins\artifacts\com.island.weather-1.1.1.island'
 dotnet run --project tests/Island.PluginTests -- $exe $pkg --live
 ```
 
